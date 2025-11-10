@@ -339,15 +339,8 @@ from langchain_core.messages import HumanMessage, SystemMessage
 
 class GroqLLM:
     def __init__(self, model_name: str = "llama-3.1-8b-instant", api_key: str =None):
-        """
-        Initialize Groq LLM
-
-        Args:
-            model_name: Groq model name (qwen2-72b-instruct, llama3-70b-8192, etc.)
-            api_key: Groq API key (or set GROQ_API_KEY environment variable)
-        """
         self.model_name = model_name
-        self.api_key = api_key or os.environ.get("GROQ_API_KEY")
+        self.api_key = api_key
 
         if not self.api_key:
             raise ValueError("Groq API key is required. Set GROQ_API_KEY environment variable or pass api_key parameter.")
