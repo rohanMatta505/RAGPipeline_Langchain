@@ -332,9 +332,7 @@ import os
 from dotenv import load_dotenv
 load_dotenv()
 
-print(os.getenv("GROQ_API_KEY"))
 
-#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
 from langchain_groq import ChatGroq
 from langchain_core.prompts import PromptTemplate
 from langchain_core.messages import HumanMessage, SystemMessage
