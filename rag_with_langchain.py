@@ -434,7 +434,6 @@ from dotenv import load_dotenv
 load_dotenv()
 
 ### Initialize the Groq LLM (set your GROQ_API_KEY in environment)
-groq_api_key = os.getenv("GROQ_API_KEY")
 
 llm=ChatGroq(groq_api_key=groq_api_key,model_name="llama-3.1-8b-instant",temperature=0.1,max_tokens=1024)
 
