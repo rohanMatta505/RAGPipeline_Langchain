@@ -331,7 +331,6 @@ rag_retriever.retrieve("what is flight boarding time")
 import os
 from dotenv import load_dotenv
 load_dotenv()
-os.environ["GROQ_API_KEY"] = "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"
 
 print(os.getenv("GROQ_API_KEY"))
 
@@ -471,4 +470,3 @@ def rag_simple(query,retriever,llm,top_k=3):
 answer=rag_simple("what was the passenger name",rag_retriever,llm)
 print(answer)
 
-!jupyter nbconvert --to python Rag_with_Langchain.ipynb
